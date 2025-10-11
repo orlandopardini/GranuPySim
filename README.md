@@ -2,6 +2,8 @@
 
 Uma simulação física **“Falling Sand”** desenvolvida em **Python + Pygame + NumPy**, com visual HD, múltiplos materiais interativos, efeitos de fogo e fumaça, e ferramentas avançadas de desenho (linhas, círculos, retângulos e carimbos).
 
+<img width="1437" height="837" alt="image" src="https://github.com/user-attachments/assets/649a0236-51f8-469d-8381-5ec54e9b8b67" />
+
 ---
 
 ## Principais Recursos
