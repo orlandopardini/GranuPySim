@@ -7,14 +7,14 @@ Uma simulação física **“Falling Sand”** desenvolvida em **Python + Pygame
 ## Principais Recursos
 
 - **Materiais físicos dinâmicos**:
-  - 🏖️ **Sand** – areia granular, acumula e desloca líquidos  
-  - 💧 **Water** – flui, espalha e interage com outros materiais  
-  - 🧱 **Wall** – barreira estática  
-  - 🔥 **Fire** – se propaga por madeira e óleo, gera fumaça  
-  - 🌫️ **Smoke** – sobe, se dispersa no ar  
-  - 🪵 **Wood** – combustível sólido que **flutua** na água  
-  - 🛢️ **Oil** – combustível líquido inflamável  
-  - 🕳️ **Empty** – espaço vazio / apagador  
+  - **Sand** – areia granular, acumula e desloca líquidos  
+  - **Water** – flui, espalha e interage com outros materiais  
+  - **Wall** – barreira estática  
+  - **Fire** – se propaga por madeira e óleo, gera fumaça  
+  - **Smoke** – sobe, se dispersa no ar  
+  - **Wood** – combustível sólido que **flutua** na água  
+  - **Oil** – combustível líquido inflamável  
+  - **Empty** – espaço vazio / apagador  
 
 - **Madeira flutuante com física realista**: sobe na água e desloca o líquido  
 - **Fogo com combustão e fumaça** dinâmica  
@@ -57,12 +57,6 @@ Uma simulação física **“Falling Sand”** desenvolvida em **Python + Pygame
 | **Saída** | `ESC` | Encerra o programa |
 
 ---
-
-## Requisitos
-
-- Python **3.9+**
-- **pygame** ≥ 2.6
-- **numpy**
 
 Instale as dependências:
 ```bash
